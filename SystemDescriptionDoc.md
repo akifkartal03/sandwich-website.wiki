@@ -1,7 +1,7 @@
 # System Description Document for Sandwich website
 
 
-## Problem definition:
+## Problem definition
 Helping people cook on their own using ingredients they have at hand.
 This project is designed in the form of web application and its main task is to show and
 recommend recipes to the visitor / user of this platform.
