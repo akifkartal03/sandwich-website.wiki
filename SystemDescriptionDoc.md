@@ -16,19 +16,3 @@ access to more premium features until they perform registration.
 ### User:
  This actor is present in the system and can use search and recommendation feature of
 the website
-
-## Library
-
-There will be an extensive use of MERN stack technologies.
-MongoDB, Express, React, Node are four key technologies that make up the stack of
-our website.
-
-### MongoDB:
-Document database.
-### Express(.js) - Node.js:
-Web framework.
-### React(.js):
-Client-side JavaScript framework.
-### Node(.js):
-The premier JavaScript web server
-
