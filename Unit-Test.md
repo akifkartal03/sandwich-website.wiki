@@ -7,7 +7,7 @@ In this project, we are using the Mern stack([check](https://github.com/akifkart
 4) SuperTest — HTTP server testing library.
 
 ## Test Results
-Check backend test codes [here.](https://github.com/akifkartal03/sandwich-recipe-app/tree/dev/backend/test) 
+Check backend API test codes [here.](https://github.com/akifkartal03/sandwich-recipe-app/tree/dev/backend/test) 
 
 <img alt="test" src="https://i.ibb.co/kKjVYCt/test-results.jpg" width="500" height="500">
  
