@@ -18,6 +18,4 @@ Check backend API test codes [here.](https://github.com/akifkartal03/sandwich-re
 ### Frontend Client test
 Check frontend test codes [here.](https://github.com/akifkartal03/sandwich-recipe-app/tree/dev/src/components/__test__)
 
-<img alt="test2" src="https://i.ibb.co/MgSZ8jv/test3-2.jpg" width="500" height="500">
- 
-#### The front-end unit tests is coming soon...
+<img alt="test2" src="https://i.ibb.co/MgSZ8jv/test3-2.jpg" width="800" height="400">
