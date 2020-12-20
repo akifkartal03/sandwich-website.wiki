@@ -13,9 +13,9 @@ In this project, we are using the Mern stack([check](https://github.com/akifkart
 ### Backend API tests
 Check backend API test codes [here.](https://github.com/akifkartal03/sandwich-recipe-app/tree/dev/backend/test) 
 
-<img alt="test" src="https://i.ibb.co/kKjVYCt/test-results.jpg" width="500" height="500">
+<img alt="test" src="https://i.ibb.co/s6zGrrH/1.jpg" width="500" height="600">
 
 ### Frontend Client test
 Check frontend test codes [here.](https://github.com/akifkartal03/sandwich-recipe-app/tree/dev/src/components/__test__)
 
-<img alt="test2" src="https://i.ibb.co/MgSZ8jv/test3-2.jpg" width="800" height="400">
+<img alt="test2" src="https://i.ibb.co/tm0nt4F/2.jpg" width="500" height="350">
